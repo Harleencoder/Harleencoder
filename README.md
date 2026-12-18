@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Harleen Kaur!
 
-<!--
-**Harleencoder/Harleencoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CSE Undergraduate | Aspiring Data Analyst | AI & Automation Enthusiast**
 
-Here are some ideas to get you started:
+I'm passionate about exploring data, building intelligent solutions, and applying technology to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Computer Science and Engineering undergraduate at Guru Nanak Dev Engineering College, Ludhiana.
+- Interested in Data Analytics, Agentic AI and intelligent automation.
+- Exploring insights through data and developing practical AI-powered applications.
+- Active in technical communities, leadership and collaborative initiatives.
+
+## Technical Skills
+
+- **Programming & Query Languages:** Python, SQL
+- **Data Analytics:** Microsoft Excel, Power BI, Data Cleaning, Data Visualization
+- **Python Libraries:** Pandas, NumPy
+- **Databases:** MongoDB, MySQL
+- **AI & Automation:** Agentic AI, Generative AI, LLM Integration, Gemini API, ElevenLabs, Twilio
+- **Frameworks:** Streamlit
+- **Tools & Platforms:** GitHub, Microsoft Office, Canva
+
+## Featured Projects
+
+### [Marine AI — Intelligent Workspace](https://github.com/Harleencoder/Marine-AI)
+
+An AI-powered workspace for intelligent task delegation, automated voice calls, task management and workflow automation.
+
+[Live Application](https://marineai.streamlit.app/)
+
+### [Agentic AI Training](https://github.com/Harleencoder/Agentic_AI_Training)
+
+A structured collection of training notes, assignments and practical exercises completed during my Agentic AI training at Auribises.
+
+## Currently Exploring
+
+- Data Analytics and Business Intelligence
+- Power BI and Interactive Dashboards
+- Data Visualization
+- Agentic AI and Workflow Automation
+
+## Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/harleen-kaur-00705b321) | [Email](mailto:harleenkaur0631@gmail.com)
