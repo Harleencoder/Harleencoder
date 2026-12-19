@@ -34,12 +34,28 @@ An AI-powered workspace for intelligent task delegation, automated voice calls, 
 A comprehensive 30-session training journey at Auribises Technologies, covering Python programming, databases, LLM integration, conversational AI, automation and practical project development.
 
 [Live Training Diary](https://agenticai-green.vercel.app/) | [Source Code](https://github.com/Harleencoder/Agentic_AI)
+
+## Ongoing Collaborative Project
+
+### Threads of Tradition — AICTE-IKS Internship Scheme 2026
+
+A six-month funded collaborative research project focused on
+Phulkari embroidery and Indian cultural heritage.
+
+Contributing to the technical development of a digital
+heritage archive as part of a four-intern team under
+faculty supervision.
+
+**Status:** Ongoing
+
+[View Project Website](https://govt-project-psi.vercel.app/)
 ## Currently Exploring
 
 - Data Analytics and Business Intelligence
 - Power BI and Interactive Dashboards
 - Data Visualization
 - Agentic AI and Workflow Automation
+
 
 ## Let's Connect
 
