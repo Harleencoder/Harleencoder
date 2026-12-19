@@ -29,10 +29,11 @@ An AI-powered workspace for intelligent task delegation, automated voice calls, 
 
 [Live Application](https://marineai.streamlit.app/)
 
-### [Agentic AI Training](https://github.com/Harleencoder/Agentic_AI_Training)
+### [Agentic AI Training](https://github.com/Harleencoder/Agentic_AI)
 
-A structured collection of training notes, assignments and practical exercises completed during my Agentic AI training at Auribises.
+A comprehensive 30-session training journey at Auribises Technologies, covering Python programming, databases, LLM integration, conversational AI, automation and practical project development.
 
+[Live Training Diary](https://agenticai-green.vercel.app/) | [Source Code](https://github.com/Harleencoder/Agentic_AI)
 ## Currently Exploring
 
 - Data Analytics and Business Intelligence
